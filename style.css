@@ -1,0 +1,256 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #000;
+  border-bottom: 2px solid #007bff;
+}
+
+.logo {
+  color: #00aaff;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e0e0e0;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00aaff;
+}
+
+/* Home */
+.home {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #001f3f, #000);
+  color: #e0e0e0;
+}
+
+/* Profile Picture */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #00aaff;
+  margin-bottom: 20px;
+  object-fit: cover;
+  transition: transform 0.4s ease, border 0.4s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+  border: 3px solid #007bff;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #00aaff;
+  transform: scale(1.05);
+}
+
+/* Section Headings */
+h2 {
+  color: #00aaff;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* About, Projects, Contact */
+.about, .projects, .contact {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+/* Projects */
+.project-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-card {
+  background: #111;
+  border: 1px solid #007bff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.6);
+}
+
+.project-card h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+.social-links a {
+  color: #00aaff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+  color: #007bff;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #888;
+  text-align: center;
+  padding: 15px 0;
+  border-top: 1px solid #007bff;
+  margin-top: 40px;
+}
+
+/* Contact Form Styling */
+#contact-form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+  background: #111;
+  border: 1px solid #007bff;
+  border-radius: 5px;
+  padding: 10px;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+  outline: none;
+  border-color: #00aaff;
+  box-shadow: 0 0 5px #00aaff;
+}
+
+#contact-form button {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#contact-form button:hover {
+  background: #00aaff;
+}
+
+#form-status {
+  margin-top: 10px;
+  color: #00aaff;
+}
+/* About Section */
+.about {
+  padding: 80px 20px;
+  background-color: #0d0d0d;
+  text-align: center;
+}
+
+.about h2 {
+  color: #00aaff;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.about-pic:hover {
+  transform: scale(1.05);
+}
+
+.about p {
+  color: #ccc;
+  max-width: 500px;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.about ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.about ul li {
+  color: #00aaff;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
